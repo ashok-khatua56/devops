@@ -43,4 +43,13 @@ Centralized logic (e.g., tags, naming patterns) and combine multiple
 values or results.
 
 # aws sts get-caller-identity ----to check the credential identity
+
+Workspaces:
+==========
+terraform workspace list
+terraform workspace new dev/stage/prod
+terraform workspace select dev
+terraform workspace show
+Override via environment variable. For CI/CD pipelines or automated scripts, set the TF_WORKSPACE environment variable (e.g., export TF_WORKSPACE=staging) instead of running interactive CLI commands.
+
 	
